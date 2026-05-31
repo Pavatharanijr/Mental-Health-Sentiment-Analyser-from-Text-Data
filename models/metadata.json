@@ -1,0 +1,15 @@
+{
+  "accuracy": 92.3,
+  "cv_mean": 80.0,
+  "cv_std": 8.5,
+  "train_size": 156,
+  "test_size": 39,
+  "total_samples": 195,
+  "label_distribution": {
+    "positive": 50,
+    "neutral": 50,
+    "negative": 60,
+    "crisis": 35
+  },
+  "model_type": "TF-IDF + Logistic Regression"
+}
